@@ -1,2 +1,3 @@
+# Exclude assignment report/docs from GitHub language statistics
 randu/* linguist-generated=true
 randu/** linguist-generated=true
